@@ -1,0 +1,20 @@
+{
+  "name": "pyrealsense2",
+  "package": "pyrealsense2",
+  "version": "1.0.0",
+  "title": "مكتبة pyrealsense2 — مكتبة pyrealsense2 للغة APL للغة APL",
+  "description": "مكتبة pyrealsense2 للغة APL. كلمات عربية للغة APL تلف حزمة pyrealsense2.",
+  "entry": "pyrealsense2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyrealsense2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyrealsense2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyrealsense2"
+}
