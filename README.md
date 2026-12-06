@@ -24,7 +24,7 @@ pip install pyrealsense2
 
 ## الكلمات اللي بتضيفها
 
-**905 عنصراً عربياً** (الدوال: 905، الثوابت: 0).
+**902 عنصراً عربياً** (الدوال: 902، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -72,10 +72,7 @@ pip install pyrealsense2
 | `بيريلسينس_2_بيرسوتيلس_يب_ادريس_يمبتي` | `pyrealsense2.pyrsutils.ip_address.empty` | دالة |
 | `بيريلسينس_2_بيرسوتيلس_يث_إعداد` | `pyrealsense2.pyrsutils.eth_config` | دالة |
 | `بيريلسينس_2_بيرسوتيلس_يث_إعداد_بويلد_كوماند` | `pyrealsense2.pyrsutils.eth_config.build_command` | دالة |
-| `بيريلسينس_2_بيرسوتيلس_يث_إعداد_دس_ت` | `pyrealsense2.pyrsutils.eth_config::dds_t` | دالة |
-| `بيريلسينس_2_بيرسوتيلس_يث_إعداد_دهكب_ت` | `pyrealsense2.pyrsutils.eth_config::dhcp_t` | دالة |
 | `بيريلسينس_2_بيرسوتيلس_يث_إعداد_فاليدات` | `pyrealsense2.pyrsutils.eth_config.validate` | دالة |
-| `بيريلسينس_2_بيرسوتيلس_يث_إعداد_لينك_ت` | `pyrealsense2.pyrsutils.eth_config::link_t` | دالة |
 | `بيريلسينس_2_بيرسوتيلس_يث_إعداد_هيدير` | `pyrealsense2.pyrsutils.eth_config_header` | دالة |
 | `بيريلسينس_2_بيريلدس_ابس_ت` | `pyrealsense2.pyrealdds.abs_t` | دالة |
 | `بيريلسينس_2_بيريلدس_بارتيسيبانت` | `pyrealsense2.pyrealdds.participant` | دالة |
