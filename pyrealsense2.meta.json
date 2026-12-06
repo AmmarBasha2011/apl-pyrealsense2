@@ -1,0 +1,17 @@
+{
+ "lib": "pyrealsense2",
+ "published_words": 905,
+ "published_funcs": 905,
+ "published_consts": 0,
+ "dropped_syntax": 3,
+ "dropped_paths": [
+  "pyrealsense2.pyrsutils.eth_config::dds_t",
+  "pyrealsense2.pyrsutils.eth_config::dhcp_t",
+  "pyrealsense2.pyrsutils.eth_config::link_t"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 902,
+ "after_funcs": 902,
+ "after_consts": 0,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
